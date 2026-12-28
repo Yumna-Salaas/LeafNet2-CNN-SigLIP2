@@ -1,0 +1,39 @@
+{
+  "model_id": "google/siglip2-so400m-patch16-256",
+  "revision": "e8708ab72d125807e45b36fb7d4e0aacbb59f379",
+  "weights_file": "model.safetensors",
+  "weights_bytes": 4542792928,
+  "weights_sha256": "810ddc85ac019e6b2738b9130ae3602e41eb093a848a297a0ad296ca1f39dc67",
+  "vision_config": {
+    "hidden_size": 1152,
+    "image_size": 256,
+    "intermediate_size": 4304,
+    "model_type": "siglip_vision_model",
+    "num_attention_heads": 16,
+    "num_hidden_layers": 27,
+    "patch_size": 16
+  },
+  "image_processor": {
+    "do_convert_rgb": null,
+    "do_normalize": true,
+    "do_rescale": true,
+    "do_resize": true,
+    "image_mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "image_std": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "image_processor_type": "SiglipImageProcessor",
+    "resample": 2,
+    "rescale_factor": 0.00392156862745098,
+    "size": {
+      "height": 256,
+      "width": 256
+    }
+  }
+}

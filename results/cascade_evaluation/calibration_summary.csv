@@ -1,0 +1,17 @@
+alpha,calibration_macro_f1,calibration_siglip2_calls,calibration_siglip2_fraction,case,expert,expert_temperature,first_stage,gate,mode,profile,seed,threshold,vision_temperature
+0.75,0.9529639494922559,3346,0.18000860770389498,image_only__efficient,image_only,2.0,efficientnet_b0,margin,threshold,efficient,42,0.7911221555990219,2.0
+0.5,0.9485415770182918,1580,0.08500107596298688,knowledge_parent__efficient,knowledge_parent,2.0,efficientnet_b0,margin,threshold,efficient,42,0.6699862682119513,2.0
+0.75,0.9533564109632685,15242,0.819991392296105,image_only__quality,image_only,2.0,efficientnet_b0,margin,threshold,quality,42,0.9268588916946694,2.0
+0.5,0.9491160829008988,11989,0.6449860124811706,knowledge_parent__quality,knowledge_parent,2.0,efficientnet_b0,margin,threshold,quality,42,0.8805068068730536,2.0
+0.5,0.94953678670802,3625,0.19501829137077684,mobilenet_v3_small__image_only__efficient,image_only,2.0,mobilenet_v3_small,margin,threshold,efficient,42,0.6914210959602393,2.0
+0.25,0.9456304339550733,3625,0.19501829137077684,mobilenet_v3_small__knowledge_parent__efficient,knowledge_parent,1.0,mobilenet_v3_small,margin,threshold,efficient,42,0.6914210959602393,2.0
+0.5,0.9507396329738755,6785,0.3650204432967506,mobilenet_v3_small__image_only__quality,image_only,2.0,mobilenet_v3_small,margin,threshold,quality,42,0.7974688658579764,2.0
+0.25,0.9472048958692623,12268,0.6599956961480525,mobilenet_v3_small__knowledge_parent__quality,knowledge_parent,1.0,mobilenet_v3_small,margin,threshold,quality,42,0.8766459165092342,2.0
+0.75,0.9514527153791814,1766,0.09500753174090812,image_only__efficient,image_only,1.0,efficientnet_b0,max_probability,threshold,efficient,1,0.7496711271024802,1.0
+0.5,0.950834974607218,1673,0.09000430385194749,knowledge_parent__efficient,knowledge_parent,2.0,efficientnet_b0,margin,threshold,efficient,1,0.6790651599224525,2.0
+0.25,0.9519039607625093,10967,0.5900043038519475,image_only__quality,image_only,1.0,efficientnet_b0,margin,threshold,quality,1,0.8742140419745672,2.0
+0.5,0.9516571278796061,13290,0.7149774047772757,knowledge_parent__quality,knowledge_parent,1.0,efficientnet_b0,margin,threshold,quality,1,0.9055333262269323,1.0
+0.5,0.9489001460287211,3346,0.18000860770389498,mobilenet_v3_small__image_only__efficient,image_only,2.0,mobilenet_v3_small,margin,threshold,efficient,1,0.6722515256558818,2.0
+0.5,0.9481941208937291,3532,0.19001506348181624,mobilenet_v3_small__knowledge_parent__efficient,knowledge_parent,2.0,mobilenet_v3_small,margin,threshold,efficient,1,0.686853917193912,2.0
+0.75,0.9503522252828739,10595,0.569991392296105,mobilenet_v3_small__image_only__quality,image_only,1.0,mobilenet_v3_small,margin,threshold,quality,1,0.8504565299596536,0.5
+0.5,0.9491564008585683,7993,0.430008607703895,mobilenet_v3_small__knowledge_parent__quality,knowledge_parent,2.0,mobilenet_v3_small,margin,threshold,quality,1,0.8123946394288407,2.0

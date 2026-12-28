@@ -1,0 +1,11 @@
+{
+  "split": "validation",
+  "seeds": [
+    42,
+    1
+  ],
+  "taskres_is_experimental": true,
+  "calibration_or_test_scored": false,
+  "small_classifier_counts_are_not_a_routing_policy": true,
+  "cached_feature_training_energy_is_not_end_to_end_inference_energy": true
+}

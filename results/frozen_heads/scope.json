@@ -1,0 +1,10 @@
+{
+  "selection_split": "validation",
+  "calibration_or_test_scored": false,
+  "search_trials": 18,
+  "encoder_frozen": true,
+  "image_features_reused": true,
+  "linear_probe_on_knowledge_trained_encoder": true,
+  "description_benefit_not_established": true,
+  "inference_energy_measured": false
+}

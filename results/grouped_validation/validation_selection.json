@@ -1,0 +1,160 @@
+{
+  "recipes": [
+    {
+      "family": "image_only",
+      "expert": "image_only",
+      "small": "efficientnet_b0",
+      "profile": "efficient",
+      "mean_macro_f1": 0.9492217655517002,
+      "mean_vlm_fraction": 0.13527609011237163
+    },
+    {
+      "family": "image_only",
+      "expert": "image_only",
+      "small": "efficientnet_b0",
+      "profile": "quality",
+      "mean_macro_f1": 0.9498536184815243,
+      "mean_vlm_fraction": 0.4632238292381311
+    },
+    {
+      "family": "knowledge_parent",
+      "expert": "knowledge_parent",
+      "small": "efficientnet_b0",
+      "profile": "efficient",
+      "mean_macro_f1": 0.9483015789149355,
+      "mean_vlm_fraction": 0.0947900424754019
+    },
+    {
+      "family": "knowledge_parent",
+      "expert": "knowledge_parent",
+      "small": "efficientnet_b0",
+      "profile": "quality",
+      "mean_macro_f1": 0.9476173047951245,
+      "mean_vlm_fraction": 0.2818162266788537
+    },
+    {
+      "family": "linear_random",
+      "expert": "linear_random_c28a7e4523c2477d",
+      "small": "efficientnet_b0",
+      "profile": "efficient",
+      "mean_macro_f1": 0.9471994366924275,
+      "mean_vlm_fraction": 0.09503199096725631
+    },
+    {
+      "family": "linear_random",
+      "expert": "linear_random_c28a7e4523c2477d",
+      "small": "efficientnet_b0",
+      "profile": "quality",
+      "mean_macro_f1": 0.9464891054643876,
+      "mean_vlm_fraction": 0.19003709876875102
+    },
+    {
+      "family": "linear_text",
+      "expert": "linear_text_55177c67424bc22d",
+      "small": "efficientnet_b0",
+      "profile": "efficient",
+      "mean_macro_f1": 0.948166236126667,
+      "mean_vlm_fraction": 0.0938760148395075
+    },
+    {
+      "family": "linear_text",
+      "expert": "linear_text_55177c67424bc22d",
+      "small": "efficientnet_b0",
+      "profile": "quality",
+      "mean_macro_f1": 0.9477504528496307,
+      "mean_vlm_fraction": 0.2818162266788537
+    },
+    {
+      "family": "linear_text_anchor",
+      "expert": "linear_text_anchor_d5bb4aaa474e824b",
+      "small": "efficientnet_b0",
+      "profile": "efficient",
+      "mean_macro_f1": 0.948166236126667,
+      "mean_vlm_fraction": 0.0938760148395075
+    },
+    {
+      "family": "linear_text_anchor",
+      "expert": "linear_text_anchor_d5bb4aaa474e824b",
+      "small": "efficientnet_b0",
+      "profile": "quality",
+      "mean_macro_f1": 0.9477504528496307,
+      "mean_vlm_fraction": 0.2818162266788537
+    },
+    {
+      "family": "taskres",
+      "expert": "taskres_8ce66c6e43f9af3a",
+      "small": "efficientnet_b0",
+      "profile": "efficient",
+      "mean_macro_f1": 0.9484693598856357,
+      "mean_vlm_fraction": 0.09503199096725631
+    },
+    {
+      "family": "taskres",
+      "expert": "taskres_8ce66c6e43f9af3a",
+      "small": "efficientnet_b0",
+      "profile": "quality",
+      "mean_macro_f1": 0.9480199519889922,
+      "mean_vlm_fraction": 0.3089682240980698
+    }
+  ],
+  "primary": {
+    "quality": {
+      "family": "image_only",
+      "expert": "image_only",
+      "small": "efficientnet_b0",
+      "profile": "quality",
+      "mean_macro_f1": 0.9498536184815243,
+      "mean_vlm_fraction": 0.4632238292381311
+    },
+    "efficient": {
+      "family": "image_only",
+      "expert": "image_only",
+      "small": "efficientnet_b0",
+      "profile": "efficient",
+      "mean_macro_f1": 0.9492217655517002,
+      "mean_vlm_fraction": 0.13527609011237163
+    }
+  },
+  "selection_scope": "validation_only_before_calibration_and_test",
+  "classifier_selection_also_used_validation": true,
+  "interpretation": "Exploratory; router folds do not remove earlier encoder/head checkpoint selection on validation.",
+  "router_selection_uses_only_small_model_scores": true,
+  "settings": {
+    "version": "classifier_cascades_v1",
+    "seeds": [
+      42,
+      1
+    ],
+    "folds": 5,
+    "fold_seed": 2026,
+    "threshold_points": 201,
+    "temperatures": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "fusion_weights": [
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "gates": [
+      "margin",
+      "max_probability",
+      "negative_entropy"
+    ],
+    "profiles": {
+      "quality": null,
+      "efficient": 0.2
+    },
+    "batch_size": 32,
+    "chunk_images": 1024,
+    "disk_reserve_gb": 12,
+    "benchmark_images": 2048,
+    "benchmark_seed": 20261021,
+    "benchmark_repeats": 3,
+    "benchmark_min_seconds": 30,
+    "energy_sync_seconds": 60
+  }
+}

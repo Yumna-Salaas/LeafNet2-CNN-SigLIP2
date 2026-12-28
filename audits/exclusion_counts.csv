@@ -1,0 +1,5 @@
+exclusion_reason,images
+extra_exact_copy_same_label,67319
+exact_pixels_conflicting_labels,2430
+class_below_study_support_threshold,168
+reviewed_conflicting_labels,29

@@ -1,0 +1,68 @@
+{
+  "source": {
+    "dataset": "enalis/LeafNet2.0",
+    "configuration": "image_caption_unified",
+    "revision": "9775fb55e61d951ca63b557b23deafefc34c5840",
+    "seed": 42,
+    "raw_images": 255825,
+    "raw_classes": 179,
+    "minimum_images_per_class": 50,
+    "minimum_groups_per_class": 10,
+    "hash_chunk_size": 1024,
+    "image_chunk_size": 2048,
+    "reviewed_conflict_keys": [
+      "837f42aaf32354e4_4965665a9af5d5d9",
+      "8bd7345d23ec2564_6879737b5172b313",
+      "8c329557e2b6a19d_eeb3b3b5d3c62632",
+      "971162d8c7e91a79_d8fc7ce268b1a344",
+      "972150732be2cc9f_8ad8e70f7ad4acc4",
+      "9cd860fcdd0636d1_34987d75326decde",
+      "a19672781ee3c17a_9f2ec2622ad2d38b",
+      "af85e07b8944a5f8_4b4f46675b5b0d07",
+      "cf3b6e813459701e_2b6161f2e4c16323",
+      "d6969ed0f10cc86e_646ce4ce8cd0e464",
+      "da6f3ea67a22414c_6969d0c988c8edb9",
+      "e89ac7389e6169a5_1900871f3f13874c",
+      "f8980c4dc03ed4df_b21b191180000193",
+      "fc7c83a0cc93c42f_043c3824271c1c48"
+    ],
+    "review_decision_source": "We excluded all 29 images in the 14 reviewed groups with matching pHash and dHash values and conflicting class labels.",
+    "approximate_similarity_exclusions": false,
+    "expected_assignment_digest": "d08e95f5dd0d51251e196ce7b79f6c143e4a9061acb7f8df61be889066a44c15",
+    "captions_used_by_models": false,
+    "python": "3.13.16",
+    "packages": {
+      "datasets": "4.0.0",
+      "pyarrow": "25.0.1",
+      "numpy": "2.2.6",
+      "pandas": "2.2.3",
+      "Pillow": "11.3.0",
+      "ImageHash": "4.3.2",
+      "scipy": "1.17.0",
+      "scikit-learn": "1.8.0",
+      "codecarbon": "3.3.1"
+    }
+  },
+  "images": 185879,
+  "classes": 173,
+  "exclusions": {
+    "extra_exact_copy_same_label": 67319,
+    "exact_pixels_conflicting_labels": 2430,
+    "class_below_study_support_threshold": 168,
+    "reviewed_conflicting_labels": 29
+  },
+  "retained_split_counts": {
+    "train": 130116,
+    "validation": 18599,
+    "calibration": 18588,
+    "test": 18576
+  },
+  "assignment_digest": "d08e95f5dd0d51251e196ce7b79f6c143e4a9061acb7f8df61be889066a44c15",
+  "index_sha256": "981a6aa6dc8f659a5766b72478d8add095539b0737c989e3c324bc960e217dba",
+  "captions_in_training_files": false,
+  "approximate_similarity_used_to_remove_images": false,
+  "exact_rotation_reflection_families_crossing_splits": 0,
+  "within_split_copies_retained": true,
+  "global_photographic_uniqueness_certified": false,
+  "external_evaluation_required": true
+}

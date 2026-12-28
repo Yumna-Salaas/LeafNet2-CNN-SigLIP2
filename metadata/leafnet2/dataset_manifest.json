@@ -1,0 +1,579 @@
+{
+  "protocol_sha256": "197bbe3800f783e9f775e7884512c091d1bf28f35846312851b9ec3785ca83fe",
+  "index_sha256": "981a6aa6dc8f659a5766b72478d8add095539b0737c989e3c324bc960e217dba",
+  "counts": {
+    "train": 130116,
+    "validation": 18599,
+    "calibration": 18588,
+    "test": 18576
+  },
+  "parts": [
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0000",
+      "rows": 2048,
+      "seal_sha256": "2f22ff511b0705508b365b420084fb191be24e7318fbbac3e8bdede4b1845fa7"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0001",
+      "rows": 2048,
+      "seal_sha256": "beeb3d4d95c25f799ba3462ebbeaa3135e056adaffef84ee9bb02a7c23dd4cef"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0002",
+      "rows": 2048,
+      "seal_sha256": "64c153b82100045096c4118e719a984842edd7fa6e7a4ca95dc3cb201d2bf787"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0003",
+      "rows": 2048,
+      "seal_sha256": "58c8f862004f53f231b0716fb95666924cd9dd4a795523c4914c1be2cb4ee45a"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0004",
+      "rows": 2048,
+      "seal_sha256": "1d75584936a3ef5389abd4fb7211430820526dc47b4db3b272b72424bbf6ef4d"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0005",
+      "rows": 2048,
+      "seal_sha256": "4d18b70ee5147dcb7fa27423727fd69432ad274d6a21f713fd71dc0f0ad201ce"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0006",
+      "rows": 2048,
+      "seal_sha256": "41f9885aaeb96a254f404b6fe05a6b132cd63bf96b98a5c707f6199a924bfee2"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0007",
+      "rows": 2048,
+      "seal_sha256": "901efac23f9db7a927d2b4db429fb9124ac9c53c40765b608872ca799e13e429"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0008",
+      "rows": 2048,
+      "seal_sha256": "2f4c8ff133b19ce223b69d95a07aae7cace2229d81059b52095a9f0cd53fd0f9"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0009",
+      "rows": 2048,
+      "seal_sha256": "7e1cd33650958c5dd38c0aabebc317fea839ec76d09bc6a6e8e72e239bb75fce"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0010",
+      "rows": 2048,
+      "seal_sha256": "01caaae1d0c42811b8b056844f4e7d6214b932d2f67c473ce36de689efcd1c42"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0011",
+      "rows": 2048,
+      "seal_sha256": "3c81b4c7cb35a02f2b47a6eefcf981b3c94727e85f26e3262da2363e7731e478"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0012",
+      "rows": 2048,
+      "seal_sha256": "c3f3c12b17da1c1500d9756362efb040fb0e13437a980c7a3f3e0c3dc6d0e720"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0013",
+      "rows": 2048,
+      "seal_sha256": "3d8199bce9203d0851719ebc19cd9b35bb8f8314edc9a3dae530241f39967e3c"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0014",
+      "rows": 2048,
+      "seal_sha256": "df24b8ede1b54bf07198301828ee67247027e56a72ae6014d59d721934a2dd30"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0015",
+      "rows": 2048,
+      "seal_sha256": "668cc0add9761f5ac2bbe41352d48945c8a6cd6c3b014e5e993d5c52bc75da93"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0016",
+      "rows": 2048,
+      "seal_sha256": "e74b71b1237bda9d2bf74d84ecaccca8c7b437ffa551785ebdaab1c8b067ac88"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0017",
+      "rows": 2048,
+      "seal_sha256": "72de94c0ea3ba7a7c74d24c6b056162f95be5ad9c79285f5f547daec8d7ec607"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0018",
+      "rows": 2048,
+      "seal_sha256": "568c6872b2d3138dedc878852eae302cc45ba7c99c5c6f93e182446f47a6b71d"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0019",
+      "rows": 2048,
+      "seal_sha256": "e8c2719b2dfaa1e16a9146f01c5c228809b76fdbb95955b25da225e80c16a428"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0020",
+      "rows": 2048,
+      "seal_sha256": "d273a4bb65db72cacea53229fcbe8d455f123537b829f491108231e355f0a1db"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0021",
+      "rows": 2048,
+      "seal_sha256": "d1dede71ffd1999d5963ee38d2b843db64e9675795cac8285b491a56f956e0b8"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0022",
+      "rows": 2048,
+      "seal_sha256": "d5fe9837deb540c3aa8ee2009ada49e96747573ddffbdb242e9d930ddaa44c89"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0023",
+      "rows": 2048,
+      "seal_sha256": "19394b2cc3ee5c92c95fcb0f4ef8a53c1ca2e585e4e47309016fc27bbe845ffe"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0024",
+      "rows": 2048,
+      "seal_sha256": "3ce79bde524fe3c66b2c4b9178076b6befd1d9cc479328291270fd5fcbb7a6e1"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0025",
+      "rows": 2048,
+      "seal_sha256": "c09d4d01bcfba3cf6add843f54a6a4eecb5d0309365bf31bea3a571c9d34c9fe"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0026",
+      "rows": 2048,
+      "seal_sha256": "da732de05704f8a8bed232331a321007326e1cde08b72aab2841200b706c86d7"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0027",
+      "rows": 2048,
+      "seal_sha256": "c4cf9905bdf0ad0a8f7839d90b8c30fa2b826c8fdf079a0303152b23ac39b809"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0028",
+      "rows": 2048,
+      "seal_sha256": "df91c804d7fe4f16663848b7d3e74f1c8cb05905d9bda713b012a0cb5b01adbf"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0029",
+      "rows": 2048,
+      "seal_sha256": "9b4f384e7e2863798cceaee768e5204fb10c33002929bb09dba43c8758769688"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0030",
+      "rows": 2048,
+      "seal_sha256": "4ab44f8fa05d22000642ba5c03bcd904af71b9ebaeb87ed9d3c219ee7d14da55"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0031",
+      "rows": 2048,
+      "seal_sha256": "00de543b05a067a25f74146a17f1e12d361e66e64cb532f22bcca4362b58e30e"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0032",
+      "rows": 2048,
+      "seal_sha256": "f3e2f1ff1452aab840efb67fa98c575658613f4252235ce09ffe81b75df37ea8"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0033",
+      "rows": 2048,
+      "seal_sha256": "bb1546b82d6e91f7c492d5db216a8e6a88b5d77b5d757e835022ea0e32efdf0b"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0034",
+      "rows": 2048,
+      "seal_sha256": "d09d934bb24ee0cc676a6525fcbfba31a02fa4b9ca6363ba6891603be952aed5"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0035",
+      "rows": 2048,
+      "seal_sha256": "a0e778175bf76ed730258450053996a081cc66520b91118483823f49a6a0b491"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0036",
+      "rows": 2048,
+      "seal_sha256": "1ec846b9592452cfbcabb54345836a5c8062ccee541e65b6e2b7fcf75ebfc1c8"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0037",
+      "rows": 2048,
+      "seal_sha256": "8fe99f9d3a668d0a4fae692d9a2a0ad0955a8a07b6e98b5a619a63e1acd2c788"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0038",
+      "rows": 2048,
+      "seal_sha256": "c4206ff0aa82c7e2f2493ce7fad7aa580dc93bd0fe798429484bd15644927e47"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0039",
+      "rows": 2048,
+      "seal_sha256": "90b333b0317829bf176561f2642a6da4942c89bd9671d9f32d834e3a4f46d446"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0040",
+      "rows": 2048,
+      "seal_sha256": "d56738c29372aafc4914e8540ea8259571c79541b701ade4838db3a5bd4203da"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0041",
+      "rows": 2048,
+      "seal_sha256": "85f65ebf5c4b3371bc4e36fcfeb40cc5c9f6a9d7685fd2f9cd654efcd52441f5"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0042",
+      "rows": 2048,
+      "seal_sha256": "421862bd6978c742f2c3eba27926a07626261e41ee0ed3acc1f2f9c069a1aa68"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0043",
+      "rows": 2048,
+      "seal_sha256": "343fb3a443eea8372153a195aa889fca15d8d5a3f966c458fb04a44ced46197a"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0044",
+      "rows": 2048,
+      "seal_sha256": "f384b1376894be96e1f09828c66098b21724f821dba41e4d4cc7e3dfb0ccfd64"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0045",
+      "rows": 2048,
+      "seal_sha256": "e1a43e1b8acf14aa0c1a920669e16d3d984d79ff177e02c565ec214d02bb7f67"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0046",
+      "rows": 2048,
+      "seal_sha256": "0119092a705db7d0d8c2512f9c173c0a89d51e2a39c061b6e1435ce5d62e9aec"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0047",
+      "rows": 2048,
+      "seal_sha256": "bf9389d94bd4f7bdadc52fb3c93350536b5851a88df367f603bc434510e62fd6"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0048",
+      "rows": 2048,
+      "seal_sha256": "009795ff711c4bfcc4e382e267ddb8cd12b8ad709bade4331ffde47066efcd14"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0049",
+      "rows": 2048,
+      "seal_sha256": "05d53c422875343acf91bd05e26067670d0e7a01209b3366e110b109f5445b47"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0050",
+      "rows": 2048,
+      "seal_sha256": "37a6774a421555e432f1d49241a845bbb3cdbceafa928860715695d9d969fecb"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0051",
+      "rows": 2048,
+      "seal_sha256": "391d3f4bf023e117115d9c27c94d6f393b271af2c132f3265b9455ab99a22740"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0052",
+      "rows": 2048,
+      "seal_sha256": "0bcb0e06511825c78ebdd12b9fc2d7f279f84e3d3742637445bf79df4e071652"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0053",
+      "rows": 2048,
+      "seal_sha256": "ae930c8f54c8efdb0c56e7c0b9e749abe16e74b46cb6f2ff07080273757d6d2a"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0054",
+      "rows": 2048,
+      "seal_sha256": "e952432eef4ab3d9a6067c7d65b63c5ef0087cf3b95ff9728ca0963767b44475"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0055",
+      "rows": 2048,
+      "seal_sha256": "3bc9b423178d2e8e631ef03552586d46ab389ea6c0220ce828851090b654b1be"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0056",
+      "rows": 2048,
+      "seal_sha256": "cbe673ac2d33b7ec3ee97f3c94710da90493d567b4d262e531bacdd2b27f70cf"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0057",
+      "rows": 2048,
+      "seal_sha256": "72415fa00dda87f32d0538453231a0dfc5c5971326ba592dbc8cb60016b926f4"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0058",
+      "rows": 2048,
+      "seal_sha256": "d094b7fa637d46743be12df6ff1a3e40b7ebfb4de37203bc7098045095c545aa"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0059",
+      "rows": 2048,
+      "seal_sha256": "919d11b3508566507d984d2ddedfc55cbaea5689df92533a0a5d7a7cb4cfd377"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0060",
+      "rows": 2048,
+      "seal_sha256": "b7885c212d85fb7fbaaceadb22a2ecd9dad68424142ca8c5dea011685de52b5e"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0061",
+      "rows": 2048,
+      "seal_sha256": "23ea850849acbf1b7e4d2327673bc3afedb84eef41eef61c78e29d73ffa20706"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0062",
+      "rows": 2048,
+      "seal_sha256": "a664338f217ae37c4867379cb848c4a0556fdb5e14724e1841755df2d6449182"
+    },
+    {
+      "split": "train",
+      "folder": "chunks/train/part_0063",
+      "rows": 1092,
+      "seal_sha256": "3e647e396dd0a2a716fb442b2ad4e78c8966a695eae28e7a196fc13a38fa3204"
+    },
+    {
+      "split": "validation",
+      "folder": "chunks/validation/part_0000",
+      "rows": 2048,
+      "seal_sha256": "287e3b6fc363a71f65b2c8f3f466b5c41caa9f548b4bf5af534303a47659a916"
+    },
+    {
+      "split": "validation",
+      "folder": "chunks/validation/part_0001",
+      "rows": 2048,
+      "seal_sha256": "7ac4b8a071ae2f855b183923e59912fc331e754648f2fefbd694a5513e361db2"
+    },
+    {
+      "split": "validation",
+      "folder": "chunks/validation/part_0002",
+      "rows": 2048,
+      "seal_sha256": "e552662cb825e474d0d1385a5609e4d641faa5714a3da22f6cd604f92928d11c"
+    },
+    {
+      "split": "validation",
+      "folder": "chunks/validation/part_0003",
+      "rows": 2048,
+      "seal_sha256": "bb49e3b91302738f87f135ff3ed46edce772efcb9cf694284b902f4db096be0c"
+    },
+    {
+      "split": "validation",
+      "folder": "chunks/validation/part_0004",
+      "rows": 2048,
+      "seal_sha256": "d3e8cd9e05b6f882f96eb52d59e49c724cf4af4c57bb6dd106f14d5225634eb3"
+    },
+    {
+      "split": "validation",
+      "folder": "chunks/validation/part_0005",
+      "rows": 2048,
+      "seal_sha256": "0ad44adb0a4728d6601fc5b596369b7fadb24d4bef5189529468c71f8f3af555"
+    },
+    {
+      "split": "validation",
+      "folder": "chunks/validation/part_0006",
+      "rows": 2048,
+      "seal_sha256": "a6e2e1ef102d24b4e6c465460f2ef2219d548e29b8a063ae37d5721978ccfb78"
+    },
+    {
+      "split": "validation",
+      "folder": "chunks/validation/part_0007",
+      "rows": 2048,
+      "seal_sha256": "0921e260cb4e0c8c96cecaff451d50ac08c3867c5103912af1e06365b30345ed"
+    },
+    {
+      "split": "validation",
+      "folder": "chunks/validation/part_0008",
+      "rows": 2048,
+      "seal_sha256": "d3f265620f52ff13ea7e96d886df08e348055b5da224196d3b5ec7f5e97d5609"
+    },
+    {
+      "split": "validation",
+      "folder": "chunks/validation/part_0009",
+      "rows": 167,
+      "seal_sha256": "e726a740bb674a345712a1505c7e20bd0a944fa96b8b8bef8d90d2e403e3a18a"
+    },
+    {
+      "split": "calibration",
+      "folder": "chunks/calibration/part_0000",
+      "rows": 2048,
+      "seal_sha256": "a425e3fed76796a0dcb29c6836443844ea54c6cde089e4386bf56341cc98bef4"
+    },
+    {
+      "split": "calibration",
+      "folder": "chunks/calibration/part_0001",
+      "rows": 2048,
+      "seal_sha256": "a3ebc30f3d235092a13188e49b834a78642a396c03c9d8ea1e5b682c1357d986"
+    },
+    {
+      "split": "calibration",
+      "folder": "chunks/calibration/part_0002",
+      "rows": 2048,
+      "seal_sha256": "164c9a66d296eca44f17d9f8e67d4c416d3a067d49b68a08119710a559329240"
+    },
+    {
+      "split": "calibration",
+      "folder": "chunks/calibration/part_0003",
+      "rows": 2048,
+      "seal_sha256": "c6cbae480ba25c361fa43037a8995b414ba3bec32c1a49eafe569862b9d10d88"
+    },
+    {
+      "split": "calibration",
+      "folder": "chunks/calibration/part_0004",
+      "rows": 2048,
+      "seal_sha256": "3cc6882b9f59b0dabde443d7dc17d076b6bf234c748273d50ac13aff2daa2b04"
+    },
+    {
+      "split": "calibration",
+      "folder": "chunks/calibration/part_0005",
+      "rows": 2048,
+      "seal_sha256": "f06719f803f3417919f2dab43635897a07c19cac37d9b5fbf17b6da0448443e4"
+    },
+    {
+      "split": "calibration",
+      "folder": "chunks/calibration/part_0006",
+      "rows": 2048,
+      "seal_sha256": "aa3e8649b059b4e2ea4bb5620568650fec54b7d6b7a54490142035f31b6f2034"
+    },
+    {
+      "split": "calibration",
+      "folder": "chunks/calibration/part_0007",
+      "rows": 2048,
+      "seal_sha256": "9ee3f3efb90cce7781fd3d4b38a03e96d317f1359b634e8af5f0bcdc6eee90ca"
+    },
+    {
+      "split": "calibration",
+      "folder": "chunks/calibration/part_0008",
+      "rows": 2048,
+      "seal_sha256": "e729715e8f6d6a0166345fdc6ba97567be12874dec7e0634de592abb20306156"
+    },
+    {
+      "split": "calibration",
+      "folder": "chunks/calibration/part_0009",
+      "rows": 156,
+      "seal_sha256": "c9ca3c970839c4525da587701287dc75c3ead8e63757edb7c16a26f49870233a"
+    },
+    {
+      "split": "test",
+      "folder": "chunks/test/part_0000",
+      "rows": 2048,
+      "seal_sha256": "4c3a3ba5cd8846385f117ddf278ea6eb70d9a28936c0ee41fb30f2ad7c819c66"
+    },
+    {
+      "split": "test",
+      "folder": "chunks/test/part_0001",
+      "rows": 2048,
+      "seal_sha256": "65b5b488851b9ead20283faef750bf68cfce6daf8712fc2f7c0a85b52d4a4ba9"
+    },
+    {
+      "split": "test",
+      "folder": "chunks/test/part_0002",
+      "rows": 2048,
+      "seal_sha256": "ecebf5fcc212e10011c397952a4e7032e2ca857067189ad83ee924a3e1ba5214"
+    },
+    {
+      "split": "test",
+      "folder": "chunks/test/part_0003",
+      "rows": 2048,
+      "seal_sha256": "f14283c35a26d878fb940f17646af4492500d780e5ff96ae59d3c49f19ee1b83"
+    },
+    {
+      "split": "test",
+      "folder": "chunks/test/part_0004",
+      "rows": 2048,
+      "seal_sha256": "ae417e3582029371a45635a4c61aa5a29e76cd86bd22b9a0e5c67c125c34f6f9"
+    },
+    {
+      "split": "test",
+      "folder": "chunks/test/part_0005",
+      "rows": 2048,
+      "seal_sha256": "1fe6994752245329e99f4b3511c993d711eb8d3df2d6abb2d2232e55eac122e1"
+    },
+    {
+      "split": "test",
+      "folder": "chunks/test/part_0006",
+      "rows": 2048,
+      "seal_sha256": "036bd8f83d36d55def08266f3e5232073fac6d00cce77240e6ac8b2169dfb851"
+    },
+    {
+      "split": "test",
+      "folder": "chunks/test/part_0007",
+      "rows": 2048,
+      "seal_sha256": "8f6dd26c8c95545dac4692f37d228907b8189196ab1799e577260f9fa337152e"
+    },
+    {
+      "split": "test",
+      "folder": "chunks/test/part_0008",
+      "rows": 2048,
+      "seal_sha256": "a37cc0bb63dec2cfa6e134cead52e4ceead6483bb375ae771b4e19f11aedd3ef"
+    },
+    {
+      "split": "test",
+      "folder": "chunks/test/part_0009",
+      "rows": 144,
+      "seal_sha256": "201ebb186b4f1acddedb866546cd89bc4d0b57660e0527029b0b041ffe219286"
+    }
+  ],
+  "complete": true,
+  "original_bytes_verified": true,
+  "captions_in_training_features": false
+}
