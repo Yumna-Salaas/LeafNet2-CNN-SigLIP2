@@ -114,7 +114,7 @@ The manifest gives the expected paths and SHA-256 checksums for the
 checkpoints, model protocols, validation logits, and cached text banks. Readers
 need to obtain these model files separately.
 
-Section 4.3 recalculates the grouped-validation ranking from the 26 saved
+Section 4.3 calculates the grouped-validation ranking from the 26 saved
 validation-score files listed in that section. Obtain those files separately
 to repeat the selection step.
 
